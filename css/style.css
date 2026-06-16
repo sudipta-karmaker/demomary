@@ -1,0 +1,28 @@
+/* All common css Start */
+*{
+    margin: 0;
+    padding: 0;
+
+    
+}
+.container{
+    width: 1140px;
+    margin: 0 auto;
+}
+/* All common css End */
+
+
+
+#headerPart{
+height: 100px;
+background: teal;
+}
+
+#headerParttwo{
+    height: 100px;
+background: yellow;
+}
+.menuBar{
+    background: tomato;
+    height: 50px;
+}
